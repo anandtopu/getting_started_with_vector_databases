@@ -1,12 +1,12 @@
-# Getting started with vector databases
+# Vector Database Course: Getting Started with Embeddings, Semantic Search and RAG
 
-[GitHub repository](https://github.com/anandtopu/getting_started_with_vector_databases) · [Automated checks](https://github.com/anandtopu/getting_started_with_vector_databases/actions)
+[![CI](https://github.com/anandtopu/getting_started_with_vector_databases/actions/workflows/ci.yml/badge.svg)](https://github.com/anandtopu/getting_started_with_vector_databases/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A vector database stores numeric representations of things and finds nearby representations. An embedding model can put differently worded descriptions near each other, letting you search for a need rather than an exact phrase.
 
 Learn by building **TinyVec**, a readable vector store, and **Marlowe Search**, a search system for a fictional marketplace. This course is for Python learners who want to understand the trade-offs before choosing a database. It starts on a laptop CPU without accounts or paid APIs.
 
-**Current release: 1.0, all eight phases delivered locally.** The 24 core modules, four [bonus modules](LEARNING_PATH.md#optional-bonus-modules-and-capstones), five [capstones](capstones/README.md), and seven [printable cheatsheets](cheatsheets/README.md) are available. Start at [Module 00](modules/00_setup/README.md), then build toward [secure Marlowe Search v6](docs/TIER5_RUNBOOK.md). Read the [Phase 8 report](docs/PHASE_8_REPORT.md) and [definition-of-done audit](docs/DEFINITION_OF_DONE.md) for executed checks and remaining external verification gaps.
+**Current release: 1.0.** The 24 core modules, four [bonus modules](LEARNING_PATH.md#optional-bonus-modules-and-capstones), five [capstones](capstones/README.md), and seven [printable cheatsheets](cheatsheets/README.md) are available. Start at [Module 00](modules/00_setup/README.md), then build toward [secure Marlowe Search v6](docs/TIER5_RUNBOOK.md). Read the [Phase 8 report](docs/PHASE_8_REPORT.md) and [definition-of-done audit](docs/DEFINITION_OF_DONE.md) for executed checks and remaining external verification gaps.
 
 Try the integrated application with `uv run --extra apps --extra qdrant streamlit run playground/marlowe.py`. Saved examples use included real-model vectors. [Application setup](docs/TIER4_APPLICATIONS.md) covers custom queries, local generation and the API.
 
@@ -140,3 +140,10 @@ See [contributing](CONTRIBUTING.md), the [code of conduct](CODE_OF_CONDUCT.md), 
 ## Reference shelf
 
 [Choosing a database](docs/CHOOSING_A_VECTOR_DATABASE.md) · [Tuning indexes](docs/INDEX_TUNING_GUIDE.md) · [Glossary](docs/GLOSSARY.md) · [Reading list](docs/READING_LIST.md) · [Troubleshooting](docs/TROUBLESHOOTING.md)
+
+## Related projects
+
+- [LangChain course](https://github.com/anandtopu/getting_started_with_langchain): chains, RAG, agents and memory
+- [SentinelRAG](https://github.com/anandtopu/sentinal-rag): multi-tenant enterprise RAG platform
+- [AI Agent Memory guide](https://github.com/anandtopu/AgentMemory): memory types explained with diagrams
+- [AI Engineer Interview Preparation](https://github.com/anandtopu/AIEngineer): modules, labs and portfolio projects
